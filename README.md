@@ -52,7 +52,7 @@ ResumeIQ/
 1. Clone the repository:
 
 ```bash
-git clone YOUR-GITHUB-REPOSITORY-URL
+git clone https://github.com/rithvikachouhan03-crypto/ResumeIQ-AI-Resume-Analyzer.git
 ```
 
 2. Navigate to the project folder:
