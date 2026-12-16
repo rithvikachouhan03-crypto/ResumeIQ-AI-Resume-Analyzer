@@ -122,3 +122,6 @@ B.Tech – Artificial Intelligence
 ## ⭐ Acknowledgement
 
 Built as a hands-on Python project to explore resume parsing, text analysis, visualization, and career recommendation systems.
+## 📸 Application Preview
+
+![ResumeIQ Dashboard](screenshots/resumeiq-dashboard.png)
